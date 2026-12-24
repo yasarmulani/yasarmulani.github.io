@@ -1,0 +1,136 @@
+/* ──────────────────────────────────────────────────────────────
+   Bootstrap 5 with the reference site's gold primary colour.
+   Everything else is stock Bootstrap, as on lukoianov.com.
+   ────────────────────────────────────────────────────────────── */
+:root {
+  --bs-primary: #b78601;
+  --bs-primary-rgb: 183, 134, 1;
+  --bs-link-color: #b78601;
+  --bs-link-color-rgb: 183, 134, 1;
+  --bs-link-hover-color: #c59e34;
+  --bs-link-hover-color-rgb: 197, 158, 52;
+}
+
+/* Same font stack the reference sets on body. */
+body {
+  -webkit-font-smoothing: antialiased;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.link-primary:hover,
+.link-primary:focus {
+  color: #c59e34 !important;
+}
+
+.btn-primary {
+  --bs-btn-bg: #b78601;
+  --bs-btn-border-color: #b78601;
+  --bs-btn-hover-bg: #9c7201;
+  --bs-btn-hover-border-color: #9c7201;
+  --bs-btn-active-bg: #9c7201;
+  --bs-btn-active-border-color: #9c7201;
+  --bs-btn-disabled-bg: #b78601;
+  --bs-btn-disabled-border-color: #b78601;
+  --bs-btn-focus-shadow-rgb: 156, 114, 1;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #b78601;
+  --bs-btn-border-color: #b78601;
+  --bs-btn-hover-bg: #b78601;
+  --bs-btn-hover-border-color: #b78601;
+  --bs-btn-active-bg: #b78601;
+  --bs-btn-active-border-color: #b78601;
+  --bs-btn-disabled-color: #b78601;
+  --bs-btn-disabled-border-color: #b78601;
+  --bs-btn-focus-shadow-rgb: 156, 114, 1;
+}
+
+/* Round photo, same size as the reference. */
+.avatar {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Light frame shown until an image is added. */
+.img-empty {
+  background: #f1f3f5;
+}
+
+.figure-img.img-empty {
+  aspect-ratio: 2 / 1;
+}
+
+/* List entries on Projects / Publications / Talks. */
+.entry {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.entry:last-child {
+  border-bottom: 0;
+}
+
+.thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  background: #fff;
+  padding: 4px;
+  border-radius: 0.375rem;
+  border: 1px solid #e9ecef;
+}
+
+.brand span {
+  font-size: 1.15rem;
+}
+
+.detail {
+  max-width: 860px;
+}
+
+/* Experience: several roles at one organization, joined by a gold timeline. */
+.role+.role {
+  margin-top: 1.25rem;
+}
+
+.roles-multi {
+  position: relative;
+  padding-left: 1.4rem;
+}
+
+.roles-multi::before {
+  content: '';
+  position: absolute;
+  left: 0.35rem;
+  top: 0.55rem;
+  bottom: 0.6rem;
+  width: 2px;
+  background: #ead9a8;
+}
+
+.roles-multi .role {
+  position: relative;
+}
+
+.roles-multi .role::before {
+  content: '';
+  position: absolute;
+  left: -1.4rem;
+  top: 0.42rem;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #b78601;
+}
+
+.roles-multi .role:first-child::before {
+  background: #b78601;
+}
