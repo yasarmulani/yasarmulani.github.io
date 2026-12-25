@@ -23,7 +23,7 @@ export const profile = {
 
 
   bio: [
-    'My research looks at the internal mechanisms of transformer reasoning: how representations move across layers, how memory is carried forward, and why a model that knows every individual fact can still fail to compose them. I try to characterize these failures experimentally and address them with architectural changes. Most recently: [AMRPA](/projects/amrpa), a cross-layer memory mechanism for multi-hop QA, and [LRQR](/projects/lrqr), which preserves bridge entities for multi-hop retrieval in decoder-only models.',
+    'I study the internal mechanisms of reasoning in transformer architectures, focusing on how intermediate representations propagate across layers, how memory is maintained, and why models fail to compose facts they individually store. My work pairs mechanistic diagnosis with lightweight architectural interventions. Most recently: [AMRPA](/projects/amrpa), a cross-layer memory mechanism for multi-hop QA, and [LRQR](/projects/lrqr), which preserves bridge entities for multi-hop retrieval in decoder-only models.',
     'I also work on quantum optimization, including [finite-depth accessibility in constrained QAOA](/publications/finite-depth-accessibility-qaoa) and [QUBO formulations for supply-chain allocation](/publications/quantum-similarity-qubo-supply-chain). Before this, I was a Research Software Engineer at Qkrishi Quantum, where the quantum-optimized portfolio and fraud-detection systems I built went into production at National Bank. I received my B.Tech in Computer Engineering from Rajarambapu Institute of Technology in 2024.',
   ],
 
@@ -67,7 +67,7 @@ export const experience = [
     period: 'Jun 2024 – Present',
     roles: [
       {
-        role: 'Software Engineering Consultant',
+        role: 'Technical Advisor – Software Engineering',
         type: 'Part-time',
         period: 'Jun 2025 – Present',
         points: [
